@@ -1,1 +1,1 @@
-{"version":"1.20.0","setup":"MK_DC_Setup.exe","notes":"New professional log: grouped by discipline, summary, colours, late days — on screen, PDF and Excel."}
+{"version": "1.21.0", "setup": "MK_DC_Setup.exe", "notes": "Log with one column block per revision (REV 00, REV 01...), full history on click, Estidama and lead time, Not submitted items, re-import updates."}
