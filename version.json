@@ -1,1 +1,1 @@
-{"version": "1.21.0", "setup": "MK_DC_Setup.exe", "notes": "Log with one column block per revision (REV 00, REV 01...), full history on click, Estidama and lead time, Not submitted items, re-import updates."}
+{"version": "1.22.0", "setup": "MK_DC_Setup.exe", "notes": "Search everything (Ctrl+F), log filters, zoom, column widths, row size, Short or Full PDF/Excel."}
