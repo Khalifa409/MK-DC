@@ -1,1 +1,1 @@
-{"version":"1.16.0","setup":"MK_DC_Setup.exe","notes":"Email templates as a list with Edit: subject, message, who is in To and CC. Each sender has his own signature."}
+{"version":"1.17.0","setup":"MK_DC_Setup.exe","notes":"Submittals page: New submission, Outstanding (all open items, filter by type), Logs with Excel and PDF export."}
