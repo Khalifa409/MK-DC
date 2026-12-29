@@ -1,1 +1,1 @@
-{"version": "1.25.0", "setup": "MK_DC_Setup.exe", "notes": "Delays & EOT with a ready delay letter, reminder emails, the Today window, a dashboard on Home, related letters under each submittal."}
+{"version": "1.26.0", "setup": "MK_DC_Setup.exe", "notes": "Delays: overlapping delays counted once; totals renamed days over allowed."}
