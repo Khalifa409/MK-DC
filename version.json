@@ -1,1 +1,1 @@
-{"version": "1.32.0", "setup": "MK_DC_Setup.exe", "notes": "Daily backups with restore, manager summary PDF, record consultant replies from the inbox, comment response sheet."}
+{"version": "1.33.0", "setup": "MK_DC_Setup.exe", "notes": "Simpler daily layout: Today with New and Reply to, Logs page with column choice, Reports page, add a missing step or fix a step."}
