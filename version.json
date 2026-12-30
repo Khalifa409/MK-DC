@@ -1,1 +1,1 @@
-{"version": "1.37.0", "setup": "MK_DC_Setup.exe", "notes": "Logs are on the Logs page only (the Logs & export tab in Submittals is gone). Also in 1.36: access and computer requests reach the admin while MK DC is open; computer codes by hand; record the step after a submittal email."}
+{"version": "1.38.0", "setup": "MK_DC_Setup.exe", "notes": "Permissions for each person (People & access > Edit): settings, people, delete, approve letters, restore backups. Saving in a shared folder: clearer message and a fix for a locked temp file."}
