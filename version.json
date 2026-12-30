@@ -1,1 +1,1 @@
-{"version": "1.35.0", "setup": "MK_DC_Setup.exe", "notes": "Choose where files are saved: Settings > Folders (a folder for each kind) and Ask me every time (a save window). Also in 1.34: Help with videos (F1), X on every window, PDF logs fit the page."}
+{"version": "1.36.0", "setup": "MK_DC_Setup.exe", "notes": "Access and computer requests now reach the admin even while MK DC is open on the admin's computer. Admin can type a computer code in People & access > Edit. After a submittal email, MK DC offers to record the step."}
