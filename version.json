@@ -1,1 +1,1 @@
-{"version": "1.39.0", "setup": "MK_DC_Setup.exe", "notes": "Simpler layout: shorter side menu, notifications bell at the top, your name menu (My account, Activity log, Help), Email book in Settings, Advanced settings folded, Today shows 5 per section, Next step suggests the likely step."}
+{"version": "1.40.0", "setup": "MK_DC_Setup.exe", "notes": "Cover sheets now match the CII forms (all types, MEP Clearance as Request for Clearance). Settings > Parties: fill names and logos from a submittal form."}
